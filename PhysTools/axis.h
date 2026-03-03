@@ -5,6 +5,7 @@
 #define PHYSTOOLS_AXIS_H
 
 #include <vector>
+#include <algorithm>
 
 #include "PhysTools/detail/advance_copy.h"
 #include "PhysTools/hdf5_serialization.h"
